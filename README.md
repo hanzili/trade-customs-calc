@@ -19,6 +19,12 @@ python3 landed_cost.py \
   --sell-price 49.00
 ```
 
+## Running Tests
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 ## License
 
 MIT
